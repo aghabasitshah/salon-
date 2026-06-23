@@ -1,0 +1,6 @@
+{
+  "name": "Boulevard Salon & Spa",
+  "description": "A luxury beauty and wellness sanctuary where every woman feels seen, celebrated, and transformed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
